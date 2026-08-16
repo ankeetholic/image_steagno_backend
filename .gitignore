@@ -1,0 +1,28 @@
+# FastAPI Backend (Python)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual Environments
+venv/
+env/
+.env
+.venv/
+
+# Database & Generated Files
+steganography.db
+uploads/
+outputs/
+
+# Machine Learning Models
+models/
+*.h5
+*.hdf5
+*.keras
+*.pt
+*.pth
+
+# OS Files
+.DS_Store
+Thumbs.db
