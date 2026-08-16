@@ -16,7 +16,7 @@ uploads/
 outputs/
 
 # Machine Learning Models
-models/
+/models/
 *.h5
 *.hdf5
 *.keras
